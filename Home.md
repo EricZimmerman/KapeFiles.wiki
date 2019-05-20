@@ -1,5 +1,1 @@
-Welcome to the KapeFiles wiki!
-
-This will be the most up to date documentation on KAPE.
-
-Click [here](https://github.com/EricZimmerman/KapeFiles/wiki/1.-Overview) to begin!
+GO [HERE](https://ericzimmerman.github.io/KapeDocs/#!index.md) FOR THE LATEST KAPE DOCUMENTATION!!
